@@ -1,0 +1,15 @@
+[project]
+name = "quantize-model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.14.0",
+    "optimum-quanto>=0.2.4",
+    "safetensors>=0.8.0",
+    "sentencepiece>=0.2.1",
+    "tokenizers>=0.22,<0.23",
+    "torch>=2.2",
+    "transformers>=4.44",
+]
